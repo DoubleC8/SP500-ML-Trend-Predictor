@@ -21,9 +21,7 @@ Rather than attempting to predict absolute price I decided to predict **market d
 
 ## Motivation & Background
 
-Coming from a background in Applied Mathematics, I'm interested in statistical analysis and software engineering. This project gave the best of both worlds.
-
-While learning full-stack development and data structures is crucial, I built this project to deepen my hands-on experience with Exploratory Data Analysis (EDA) and predictive modeling.
+Coming from a background in Applied Mathematics, I'm naturally interested in statistical analysis and machine learning. By working on this project it allowed me to deepen my hands-on experience with Exploratory Data Analysis (EDA) and predictive modeling.
 
 ## Results & Evaluation
 
